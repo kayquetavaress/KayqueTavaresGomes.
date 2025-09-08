@@ -1,0 +1,304 @@
+/* =========================
+  Estilos gerais
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Josefin Sans', sans-serif;
+  margin: 0;
+  background-color: #000000; /* Fundo geral do site */
+}
+
+/* =========================
+  Navbar - Cabeçalho
+========================= */
+.navbar {
+  background-color: #000000 !important; /* Fundo preto */
+  transition: background-color 0.3s ease;
+}
+
+.navbar .navbar-brand.logo {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navbar .navbar-brand.logo span {
+  color: #ffffff;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  font-size: 1.1rem;
+  position: relative;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #0019fa;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar .nav-link:hover::after {
+  width: 80%;
+}
+
+.navbar .nav-link:hover {
+  color: #0019fa !important;
+}
+
+/* =========================
+  Hero / Background
+========================= */
+.background {
+  background-color: #000000; /* Fundo geral do site */
+  background-image: url(./img/background.jpeg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: 80% top;
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+/* Hero text */
+.Main h1 {
+  color: #fff;
+  font-size: 75px;
+}
+
+.Main h1 span {
+  color: #ffffff;
+}
+
+.Main h3, .Main h4 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* =========================
+  Seções - Fundos
+========================= */
+#sobre {
+    background-color: #181818 !important; /* Fundo mais claro para "Sobre Mim" */
+}
+
+#habilidades,
+#Ferramentas,
+#projetos,
+#contato {
+    background-color: #000000 !important; /* Cinza escuro para as demais seções */
+}
+
+/* =========================
+  Cards de Habilidades / Ferramentas
+========================= */
+.card {
+  background-color: #222;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.card i {
+  color: #0019fa;
+  text-shadow: none;
+}
+
+.card h5 {
+  margin-top: 15px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.card p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.4rem;
+}
+
+/* =========================
+  Projetos com overlay
+========================= */
+.projeto-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.2);
+  overflow: hidden;
+  position: relative;
+  height: 280px;
+  background-size: cover;
+  background-position: right center;
+  transition: transform 0.3s ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-5px);
+}
+
+.projeto-card .overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.projeto-card:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.projeto-card .overlay h5 {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.projeto-card .overlay p {
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+/* =========================
+  Botões personalizados
+========================= */
+.btn-primary {
+  background-color: #0019fa !important;
+  border-color: #0019fa !important;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0019fa!important;
+  border-color: #0019fa!important;
+}
+
+/* =========================
+  Seção Contato
+========================= */
+.contato-email {
+  background-color: #222;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.contato-email i {
+  color: #f2545b;
+}
+
+/* =========================
+  Rodapé
+========================= */
+footer {
+  background-color: #000 !important;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+/* =========================
+  Responsividade fina
+========================= */
+@media (max-width: 768px) {
+  .Main h1 {
+    font-size: 40px;
+  }
+
+  .Main h3 {
+    font-size: 18px;
+  }
+
+  .projeto-card {
+    height: 220px;
+  }
+}
+
+.card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Nome Principal */
+.nome-principal {
+  font-size: 90px;
+  font-weight: bold;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.nome-principal span {
+  color: #ffffff;
+}
+
+
+.projeto-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(39, 39, 39, 0.2);
+  overflow: hidden;
+  position: relative;
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+.projeto-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Overlay agora sempre visível */
+.projeto-card .overlay.fixed {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.75); /* aumentei a opacidade de 0.65 para 0.75 */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 1; /* sempre visível */
+  transform: translateY(0);
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); /* adiciona sombra ao texto */
+}
+
+
+.projeto-card .overlay.fixed h5 {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.projeto-card .overlay.fixed p {
+  color: #ddd;
+  font-size: 0.9rem;
+}
